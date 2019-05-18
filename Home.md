@@ -3,7 +3,7 @@
 
 ## Используемые технологии:
 * MongoDB
-* Javascript 
+* JavaScript 
 * Node.js
 * Google Maps API
 
