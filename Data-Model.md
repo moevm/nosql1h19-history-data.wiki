@@ -77,10 +77,9 @@ INSERT coordinates(_id, lat, lng)
 	VALUES (_id, lat, lng);`
 
 ### Запрос на поиск данных 
-`SELECT * FROM data 
-LEFT JOIN way_tags 
-ON way_id = way_tags.way_id 
-WHERE way_id = id AND way_tag.v IN ("tag1", "tag2");`
+`DELETE *
+FROM Достопримечательности INNER JOIN Координаты ON Достопримечательности.[_id] = Координаты.[_id];
+`
 
 ## Количество запросов
 
