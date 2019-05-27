@@ -77,7 +77,7 @@ INSERT coordinates(_id, lat, lng)
 	VALUES (_id, lat, lng);`
 
 ### Запрос на поиск данных 
-`DELETE *
+`SELECT *
 FROM Достопримечательности INNER JOIN Координаты ON Достопримечательности.[_id] = Координаты.[_id];
 `
 
